@@ -37,6 +37,10 @@
 		{
 			"Name": "DaySequence",
 			"Enabled": true
+		},
+		{
+			"Name": "BlueprintAIExporter",
+			"Enabled": true
 		}
 	]
 }
