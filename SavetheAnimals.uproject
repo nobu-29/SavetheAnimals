@@ -41,6 +41,10 @@
 		{
 			"Name": "MovieRenderPipeline",
 			"Enabled": true
+		},
+		{
+			"Name": "BlueprintAIExporter",
+			"Enabled": true
 		}
 	]
 }
